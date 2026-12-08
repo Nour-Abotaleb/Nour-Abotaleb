@@ -12,7 +12,7 @@ Open to frontend roles, remote or in Cairo.
 - Dobzz (Vue.js): multi-tenant e-commerce SaaS with customer, admin and super admin dashboards. https://dobzz.com
 - BuilderERP (Vue.js): real estate ERP covering properties, customers, contracts, sales and reporting. https://buildererp.net
 - EdTech apps at ZonNet (React.js, React Native): Learn at Dolphin, Parrotabc and Arabic Way, web and mobile learning apps for children's curriculum, foreign languages, and Arabic for non-native speakers.
-- Systems Analysis Portfolio: SRS documents, business requirement analyses and feasibility studies.
+- Systems Analysis Portfolio: SRS documents, business requirement analyses and feasibility studies. https://drive.google.com/drive/folders/1FwVtYqDDrDvmO8GsmFtsNfQgDI0HcMoY?usp=sharing
 
 ## 🛠️ Tech stack
 
